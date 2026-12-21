@@ -8,8 +8,8 @@ require (
 	github.com/egymgmbh/go-prefix-writer v0.0.0-20180609083313-7326ea162eca
 	github.com/go-logr/logr v1.4.3
 	github.com/google/go-cmp v0.7.0
-	github.com/kcp-dev/apimachinery/v2 v2.0.0-20261105081808-dc219c6dd3d5
-	github.com/kcp-dev/client-go v0.0.0-20261105082548-e350d5d03c7e
+	github.com/kcp-dev/apimachinery/v2 v2.0.0-20261221005211-64d57ff178f2
+	github.com/kcp-dev/client-go v0.0.0-20261221012533-0ce7035f86e0
 	github.com/kcp-dev/logicalcluster/v3 v3.0.5
 	github.com/muesli/reflow v0.3.0
 	github.com/onsi/gomega v1.38.2
